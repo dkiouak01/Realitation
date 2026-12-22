@@ -1,0 +1,11 @@
+function afficherProfil() {
+    let nom = "Sara";
+    let role = "Développeuse";
+    let taches = 3;
+
+    console.log("Nom : " + nom);
+    console.log("Rôle : " + role);
+    console.log("Tâches en cours : " + taches);
+}
+
+afficherProfil();
